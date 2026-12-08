@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MedicPlant | Consultorio de medicina tradicional y herbolaria</title>
+  <meta name="description" content="MedicPlant es un consultorio de medicina tradicional con venta de plantas medicinales y productos herbolarios. Conoce nuestros servicios, horarios y productos.">
+  <meta name="theme-color" content="#1F4D3A">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ENCABEZADO -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#presentacion" aria-label="MedicPlant, ir al inicio">
+        <img src="img/logo.svg" alt="" width="48" height="48">
+        <div>
+          <h1 class="site-title">MedicPlant</h1>
+          <p class="site-tagline">Medicina tradicional y herbolaria</p>
+        </div>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="nav-toggle-text">Menú</span>
+      </button>
+
+      <nav class="site-nav" aria-label="Principal">
+        <ul id="menu-principal">
+          <li><a href="#presentacion">Inicio</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#horarios">Horarios y costos</a></li>
+          <li><a href="#multimedia">Multimedia</a></li>
+          <li><a href="#contacto" class="nav-cta">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- SECCIÓN DE PRESENTACIÓN -->
+    <section id="presentacion" class="hero" aria-labelledby="titulo-presentacion">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h2 id="titulo-presentacion">Medicina tradicional con consulta personal y plantas de confianza</h2>
+          <p>En MedicPlant te recibimos en consultorio para platicar de tus molestias, tus hábitos y tu historial. Después te orientamos sobre el uso de plantas medicinales y, si lo necesitas, puedes llevarte en el mismo lugar los productos que revisamos juntos.</p>
+          <p class="hero-actions">
+            <a class="btn btn-primary" href="#contacto">Agendar una consulta</a>
+            <a class="btn btn-ghost" href="#productos">Ver productos</a>
+          </p>
+          <ol class="steps" aria-label="Cómo es una visita">
+            <li><strong>Consulta.</strong> Escuchamos tu caso con calma.</li>
+            <li><strong>Orientación.</strong> Te explicamos qué plantas se usan y cómo.</li>
+            <li><strong>Seguimiento.</strong> Revisamos cómo te fue y ajustamos.</li>
+          </ol>
+        </div>
+
+        <figure class="plate">
+          <img src="img/hero-manzanilla.svg" width="480" height="620"
+               alt="Lámina de herbario con una planta de manzanilla: flores blancas de centro amarillo, hojas finas y una escala en centímetros.">
+          <figcaption>
+            <em>Matricaria chamomilla</em> L.<br>
+            Manzanilla. Lámina de herbario del consultorio.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section id="productos" class="section" aria-labelledby="titulo-productos">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="titulo-productos">Productos del herbolario</h2>
+          <p>Cada producto lleva el nombre científico de la planta para que sepas exactamente qué compras. Los precios son en pesos mexicanos.</p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product">
+            <img src="img/p-manzanilla.svg" width="160" height="120" alt="Taza de té de manzanilla con una flor al lado" loading="lazy">
+            <div class="product-body">
+              <h3>Té de manzanilla</h3>
+              <p class="latin"><em>Matricaria chamomilla</em></p>
+              <p>Flor seca en bolsa de 50 g. Se usa tradicionalmente como infusión después de la comida.</p>
+              <p class="product-foot"><span class="price">$65</span> <a href="#contacto">Preguntar por este producto</a></p>
+            </div>
+          </article>
+
+          <article class="product">
+            <img src="img/p-arnica.svg" width="160" height="120" alt="Frasco de pomada de árnica con etiqueta de flor" loading="lazy">
+            <div class="product-body">
+              <h3>Pomada de árnica</h3>
+              <p class="latin"><em>Arnica montana</em></p>
+              <p>Frasco de 30 g para uso externo. Se aplica en piel sana, nunca en heridas abiertas.</p>
+              <p class="product-foot"><span class="price">$120</span> <a href="#contacto">Preguntar por este producto</a></p>
+            </div>
+          </article>
+
+          <article class="product">
+            <img src="img/p-sabila.svg" width="160" height="120" alt="Planta de sábila en una maceta color vino" loading="lazy">
+            <div class="product-body">
+              <h3>Sábila en maceta</h3>
+              <p class="latin"><em>Aloe vera</em></p>
+              <p>Planta joven en maceta del número 10, con una hoja de cuidados para tu casa.</p>
+              <p class="product-foot"><span class="price">$90</span> <a href="#contacto">Preguntar por este producto</a></p>
+            </div>
+          </article>
+
+          <article class="product">
+            <img src="img/p-gordolobo.svg" width="160" height="120" alt="Botella de jarabe de gordolobo con etiqueta de hojas" loading="lazy">
+            <div class="product-body">
+              <h3>Jarabe de gordolobo</h3>
+              <p class="latin"><em>Verbascum thapsus</em></p>
+              <p>Botella de 250 ml hecha en el consultorio. Pregunta por la dosis según la edad.</p>
+              <p class="product-foot"><span class="price">$140</span> <a href="#contacto">Preguntar por este producto</a></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TABLA DE INFORMACIÓN -->
+    <section id="horarios" class="section section-tint" aria-labelledby="titulo-horarios">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="titulo-horarios">Horarios y costos</h2>
+          <p>Las consultas se agendan con cita. La tienda de productos atiende sin cita en el horario de la derecha.</p>
+        </div>
+
+        <div class="tables">
+          <div class="table-wrap" role="region" aria-labelledby="cap-servicios" tabindex="0">
+            <table>
+              <caption id="cap-servicios">Servicios del consultorio, duración y costo</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Servicio</th>
+                  <th scope="col">Duración</th>
+                  <th scope="col" class="num">Costo (MXN)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Primera consulta</th><td>60 min</td><td class="num">$450</td></tr>
+                <tr><th scope="row">Consulta de seguimiento</th><td>40 min</td><td class="num">$300</td></tr>
+                <tr><th scope="row">Orientación sobre uso de plantas</th><td>30 min</td><td class="num">$200</td></tr>
+                <tr><th scope="row">Masaje con compresas de hierbas</th><td>50 min</td><td class="num">$500</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="table-wrap" role="region" aria-labelledby="cap-horario" tabindex="0">
+            <table>
+              <caption id="cap-horario">Horario de atención</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Día</th>
+                  <th scope="col">Consultorio</th>
+                  <th scope="col">Tienda</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Lunes a viernes</th><td>9:00 a 18:00</td><td>9:00 a 19:00</td></tr>
+                <tr><th scope="row">Sábado</th><td>9:00 a 14:00</td><td>9:00 a 15:00</td></tr>
+                <tr><th scope="row">Domingo</th><td>Cerrado</td><td>Cerrado</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN MULTIMEDIA -->
+    <section id="multimedia" class="section section-dark" aria-labelledby="titulo-multimedia">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="titulo-multimedia">Conoce el consultorio</h2>
+          <p>Mira el video de presentación y escucha el audio de ambiente que suena en la sala de espera.</p>
+        </div>
+
+        <div class="media-grid">
+          <figure class="media-item">
+            <video controls preload="metadata" poster="media/poster.jpg" width="854" height="480">
+              <source src="media/medicplant-presentacion.mp4" type="video/mp4">
+              <track kind="captions" src="media/subtitulos.vtt" srclang="es" label="Español" default>
+              <p>Tu navegador no puede reproducir el video. <a href="media/medicplant-presentacion.mp4">Descárgalo aquí</a>.</p>
+            </video>
+            <figcaption>Video: presentación de MedicPlant (14 segundos, con subtítulos).</figcaption>
+          </figure>
+
+          <figure class="media-item media-audio">
+            <img src="img/p-manzanilla.svg" alt="" width="160" height="120" loading="lazy">
+            <figcaption id="cap-audio">Audio: ambiente de la sala de espera (30 segundos).</figcaption>
+            <audio controls preload="none" aria-labelledby="cap-audio">
+              <source src="media/ambiente-sala.mp3" type="audio/mpeg">
+              <p>Tu navegador no puede reproducir el audio. <a href="media/ambiente-sala.mp3">Descárgalo aquí</a>.</p>
+            </audio>
+            <details>
+              <summary>Descripción del audio</summary>
+              <p>Es una pieza instrumental suave, sin voz, con notas largas y lentas. Sirve para ambientar la sala de espera.</p>
+            </details>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMULARIO DE CONTACTO -->
+    <section id="contacto" class="section" aria-labelledby="titulo-contacto">
+      <div class="container contact-grid">
+        <div>
+          <div class="section-head">
+            <h2 id="titulo-contacto">Agenda tu consulta</h2>
+            <p>Cuéntanos qué necesitas y te respondemos en un día hábil. Los campos con asterisco son obligatorios.</p>
+          </div>
+
+          <form id="form-contacto" action="#" method="post" novalidate>
+            <div class="field">
+              <label for="nombre">Nombre completo <span aria-hidden="true">*</span></label>
+              <input type="text" id="nombre" name="nombre" required minlength="3" maxlength="60"
+                     pattern="[A-Za-zÁÉÍÓÚÜÑáéíóúüñ' .\-]{3,60}" autocomplete="name"
+                     aria-describedby="ayuda-nombre error-nombre">
+              <p class="hint" id="ayuda-nombre">Usa solo letras y espacios.</p>
+              <p class="error" id="error-nombre" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label for="correo">Correo electrónico <span aria-hidden="true">*</span></label>
+              <input type="email" id="correo" name="correo" required maxlength="80" autocomplete="email"
+                     placeholder="nombre@ejemplo.com" aria-describedby="error-correo">
+              <p class="error" id="error-correo" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label for="mensaje">Mensaje <span aria-hidden="true">*</span></label>
+              <textarea id="mensaje" name="mensaje" rows="5" required minlength="10" maxlength="500"
+                        aria-describedby="ayuda-mensaje error-mensaje"></textarea>
+              <p class="hint" id="ayuda-mensaje"><span id="contador">0</span> de 500 caracteres. Mínimo 10.</p>
+              <p class="error" id="error-mensaje" role="alert"></p>
+            </div>
+
+            <div class="field field-check">
+              <input type="checkbox" id="aviso" name="aviso" required aria-describedby="error-aviso">
+              <label for="aviso">Acepto que MedicPlant use mis datos solo para responder este mensaje. <span aria-hidden="true">*</span></label>
+              <p class="error" id="error-aviso" role="alert"></p>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+            <p id="estado-formulario" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <aside class="contact-card" aria-label="Datos del consultorio">
+          <h3>Visítanos</h3>
+          <address>
+            Calle Hierbabuena 24, Centro<br>
+            Querétaro, Qro., 76000<br>
+            <a href="tel:+524420000000">442 000 0000</a><br>
+            <a href="mailto:hola@medicplant.example">hola@medicplant.example</a>
+          </address>
+          <p class="notice"><strong>Importante.</strong> La medicina tradicional complementa la atención médica, no la sustituye. Si tienes una urgencia, acude a un servicio de salud.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="copyright">&copy; <span id="anio">2026</span> MedicPlant. Todos los derechos reservados.</p>
+
+      <nav aria-label="Redes sociales">
+        <ul class="social">
+          <li>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8s-1.4-.3-2.8-.3c-2.8 0-4.5 1.7-4.5 4.6v2.4H6.7v3.3h2.9V22z"/></svg>
+              <span>Facebook<span class="visually-hidden"> (abre en otra pestaña)</span></span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.2-3.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+              <span>Instagram<span class="visually-hidden"> (abre en otra pestaña)</span></span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg>
+              <span>YouTube<span class="visually-hidden"> (abre en otra pestaña)</span></span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
