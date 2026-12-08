@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-label="Botella de jarabe de gordolobo" width="160" height="120"><rect width="160" height="120" fill="#DDE8DA"/><ellipse cx="80" cy="104" rx="36" ry="6" fill="#1F4D3A" opacity=".15"/>
+<rect x="68" y="14" width="24" height="16" rx="3" fill="#1F4D3A"/>
+<path d="M70 30 H90 V44 C106 50 112 60 112 72 V94 C112 100 108 104 102 104 H58 C52 104 48 100 48 94 V72 C48 60 54 50 70 44Z" fill="#FFFFFF" stroke="#1F4D3A" stroke-width="3"/>
+<path d="M50 78 H110 V94 C110 99 106 102 101 102 H59 C54 102 50 99 50 94Z" fill="#A8174E" opacity=".85"/>
+<rect x="58" y="56" width="44" height="30" rx="3" fill="#FBFCF8" stroke="#1F4D3A" stroke-width="2"/>
+<path d="M80 80 C70 74 68 66 70 60 C78 62 82 70 80 80Z M80 80 C90 74 92 66 90 60 C82 62 78 70 80 80Z" fill="#4F8A5B"/></svg>

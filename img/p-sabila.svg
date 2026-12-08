@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-label="Planta de sábila en maceta" width="160" height="120"><rect width="160" height="120" fill="#DDE8DA"/><ellipse cx="80" cy="102" rx="44" ry="6" fill="#1F4D3A" opacity=".15"/>
+<path d="M60 100 L66 82 H94 L100 100Z" fill="#A8174E" stroke="#1F4D3A" stroke-width="3"/>
+<path d="M80 84 C66 60 68 36 80 18 C92 36 94 60 80 84Z" fill="#4F8A5B" stroke="#1F4D3A" stroke-width="3"/>
+<path d="M76 84 C58 72 46 54 44 38 C60 44 74 60 76 84Z" fill="#4F8A5B" stroke="#1F4D3A" stroke-width="3"/>
+<path d="M84 84 C102 72 114 54 116 38 C100 44 86 60 84 84Z" fill="#4F8A5B" stroke="#1F4D3A" stroke-width="3"/>
+<path d="M80 30 V70" stroke="#DDE8DA" stroke-width="2" stroke-linecap="round"/></svg>
